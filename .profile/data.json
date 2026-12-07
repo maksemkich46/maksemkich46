@@ -1,5 +1,5 @@
 {
- "key": "ee6464ac",
+ "key": "cfa83dcb",
  "stars": 0,
  "contributions": 114,
  "repos": 6,
@@ -93,9 +93,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
