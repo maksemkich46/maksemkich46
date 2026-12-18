@@ -1,5 +1,5 @@
 {
- "key": "c898bcce",
+ "key": "e992df0",
  "stars": 0,
  "contributions": 115,
  "repos": 6,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "HTML",
-   534189
+   551055
   ],
   [
    "Kotlin",
@@ -113,9 +113,13 @@
    {
     "c": 1,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
