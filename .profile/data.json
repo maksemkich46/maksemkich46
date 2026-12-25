@@ -1,25 +1,25 @@
 {
- "key": "35656077",
+ "key": "86d5a82e",
  "stars": 0,
- "contributions": 137,
+ "contributions": 143,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
-   "TypeScript",
-   574158
-  ],
-  [
    "HTML",
-   298140
+   681742
   ],
   [
    "Kotlin",
    274350
   ],
   [
+   "JavaScript",
+   33802
+  ],
+  [
    "CSS",
-   22581
+   550
   ]
  ],
  "days": [
@@ -124,7 +124,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 8,
     "day": 25,
     "today": true
    },
@@ -188,7 +188,7 @@
    "text": "Тут располагается хостинг для сайта СолнВымАвтоТранс. Сама готовая ссылка на строке ниже ⏬",
    "fork": false,
    "stars": 0,
-   "language": "TypeScript",
+   "language": "HTML",
    "topics": []
   }
  ]
